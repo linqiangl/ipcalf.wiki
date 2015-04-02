@@ -1,4 +1,7 @@
-    础上又添加了几个开源项目。
+http://blog.csdn.net/zouxinfox/article/details/5865249
+http://archives.guao.hk/posts/35-google-open-source-projects-you-probably-do-not-know.html   
+
+ 础上又添加了几个开源项目。
 
 googletest
 
